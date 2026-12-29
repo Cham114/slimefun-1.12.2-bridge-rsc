@@ -1,0 +1,36 @@
+RSC_TEST_PRESS:
+  item_group: rsc_test_parts
+  item:
+    material: IRON_BLOCK
+    name: '&6Test press'
+  recipe_type: ENHANCED_CRAFTING_TABLE
+  recipe:
+    4: {material_type: slimefun, material: RSC_TEST_PLATE}
+    5: {material: PISTON}
+    6: {material_type: slimefun, material: RSC_TEST_PLATE}
+  input: [10, 11]
+  output: [15, 16]
+  capacity: 0
+  energyPerCraft: 0
+  speed: 1
+  recipes:
+    press:
+      seconds: 2
+      input:
+        1: {material_type: slimefun, material: RSC_TEST_PLATE, amount: 2}
+      output:
+        1: {material_type: slimefun, material: RSC_TEST_DUST, amount: 1}
+    catalyst:
+      seconds: 0
+      input:
+        1: {material_type: mc, material: STICK, noConsume: true}
+        2: {material_type: mc, material: COBBLESTONE, amount: 2}
+      output:
+        1: {material_type: mc, material: GRAVEL, amount: 1}
+    display_only:
+      forDisplay: true
+      seconds: 0
+      input:
+        1: {material: DIRT}
+      output:
+        1: {material: DIAMOND}

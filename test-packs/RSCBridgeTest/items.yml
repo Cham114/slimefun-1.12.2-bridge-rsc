@@ -1,0 +1,24 @@
+# Forward reference: DUST is declared first, but its guide recipe refers to PLATE.
+RSC_TEST_DUST:
+  item_group: rsc_test_parts
+  item:
+    name: '&bTest dust'
+    material_type: mc
+    material: GUNPOWDER
+    lore: ['&7Produced by the press, not the crafting table.']
+  placeable: false
+  recipe_type: RSC_TEST_PRESSING
+  recipe:
+    5: {material_type: slimefun, material: RSC_TEST_PLATE, amount: 2}
+RSC_TEST_PLATE:
+  item_group: rsc_test_parts
+  item:
+    material: IRON_INGOT
+    name: '&aTest plate'
+    amount: 2
+  placeable: false
+  recipe_type: ENHANCED_CRAFTING_TABLE
+  recipe:
+    2: {material_type: mc, material: PAPER}
+    5: {material_type: mc, material: IRON_INGOT}
+    8: {material_type: mc, material: PAPER}

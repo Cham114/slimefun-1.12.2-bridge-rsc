@@ -1,0 +1,6 @@
+id: RSCBridgeTest
+name: RSC 1.12 bridge smoke test
+version: '1'
+depends: []
+pluginDepends: []
+authors: [Bridge]

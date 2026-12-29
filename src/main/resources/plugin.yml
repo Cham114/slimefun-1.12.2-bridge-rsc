@@ -1,0 +1,13 @@
+name: RykenSlimefunCustomizer
+main: port.rsc.RykenSlimefunCustomizer
+version: '27.3-port.1'
+depend: [Slimefun]
+description: Offline RSC YAML compatibility for Slimefun on Paper 1.12.2
+commands:
+  rsc:
+    description: Show loaded RSC data packs and registration counts
+    usage: /rsc [info|list]
+    permission: rsc.admin
+permissions:
+  rsc.admin:
+    default: op

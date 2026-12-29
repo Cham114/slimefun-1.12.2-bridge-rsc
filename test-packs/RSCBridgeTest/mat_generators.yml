@@ -1,0 +1,12 @@
+RSC_TEST_SOURCE:
+  item_group: rsc_test_parts
+  item:
+    material: GOLD_BLOCK
+    name: '&aTest source'
+  recipe_type: 'NULL'
+  capacity: 0
+  per: 0
+  tickRate: 5
+  status: 13
+  output: [15, 16]
+  outputItem: {material_type: slimefun, material: RSC_TEST_PLATE, amount: 1}

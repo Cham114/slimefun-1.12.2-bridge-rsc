@@ -1,0 +1,12 @@
+rsc_test_root:
+  type: nested
+  item:
+    material: BOOK
+    name: '&6RSC Test'
+rsc_test_parts:
+  type: sub
+  parent: rsc_test_root
+  tier: 4
+  item:
+    material: LIGHT_BLUE_STAINED_GLASS_PANE
+    name: '&bRSC Bridge Test'

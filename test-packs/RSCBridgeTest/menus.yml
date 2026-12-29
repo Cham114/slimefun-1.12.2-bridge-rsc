@@ -1,0 +1,12 @@
+RSC_TEST_PRESS:
+  title: '&6Test press'
+  slots:
+    4: {material: PAPER, name: '&aLeft: input / Right: output'}
+    13:
+      material: BLACK_STAINED_GLASS_PANE
+      name: '&7Idle'
+      progressbar: true
+RSC_TEST_SOURCE:
+  title: '&aTest source'
+  slots:
+    13: {material: CLOCK, name: '&7Generation'}

@@ -1,0 +1,3 @@
+# Optional settings; this file is not extracted automatically.
+debug: false
+strict-plugin-depends: true

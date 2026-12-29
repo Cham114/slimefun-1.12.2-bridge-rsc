@@ -1,0 +1,7 @@
+RSC_TEST_CELL:
+  item_group: rsc_test_parts
+  item:
+    material: LAPIS_BLOCK
+    name: '&eTest cell (512 J)'
+  capacity: 512
+  recipe_type: 'NULL'

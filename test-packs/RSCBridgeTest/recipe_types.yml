@@ -1,0 +1,5 @@
+RSC_TEST_PRESSING:
+  material_type: mc
+  material: IRON_BLOCK
+  name: '&6Test press'
+  lore: ['&7Insert two plates in the press.']
